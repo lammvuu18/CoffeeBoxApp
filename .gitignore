@@ -1,0 +1,14 @@
+# Android Studio
+.gradle/
+.idea/
+*.iml
+build/
+
+# Local config
+local.properties
+
+# OS files
+.DS_Store
+
+# Kotlin/Java logs
+*.log
